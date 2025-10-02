@@ -1,0 +1,65 @@
+{
+	"info": {
+		"_postman_id": "c6f1980d-6f69-4a40-b519-e83469c2603e",
+		"name": "Student Management Assignment",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "15386507"
+	},
+	"item": [
+		{
+			"name": "enroll",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"studentId\": \"student1\",\n    \"courseIds\": [\n      \"course1\",\n      \"course2\"\n    ]\n  }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:3000/enroll"
+			},
+			"response": []
+		},
+		{
+			"name": "get students",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:3000/students"
+			},
+			"response": []
+		},
+		{
+			"name": "course timeline",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"timetableId\": \"tt1\",\n    \"day_of_week\": 2,\n    \"start_time\": \"10:00\",\n    \"end_time\": \"11:30\"\n  }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:3000/courses/course1/timetable"
+			},
+			"response": []
+		}
+	]
+}
